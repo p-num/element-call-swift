@@ -1,6 +1,6 @@
 {
-  "revision": "e1849d1d651dc90e17ef2c580e5de4d09d9f3603",
-  "version": "0.28.2-letro.8+e1849d1d6",
+  "revision": "be3f36e1fcfc3f2cb6f22585df9bf9d9909bf663",
+  "version": "0.28.2-letro.10+be3f36e1f",
   "contract": {
     "version": 1,
     "brands": [
@@ -13,14 +13,14 @@
   "upstream_ios_revision": "4447399a32d4a6f1106dd724441824002bf113a9",
   "build": {
     "kind": "local",
-    "command": "node --max-old-space-size=4096 node_modules/vite/bin/vite.js build --outDir /Users/ehsanahmadi/element/worktrees/call-mute-ownership/agent-workspace/call-mute-ownership/builds/dist-embedded --config vite-embedded.config.ts",
-    "dist_manifest_sha256": "bab09ef557f27b0d45098745ce4e2278bf0e7122efbf07ea669e9358f7463ffe",
+    "command": "node --max-old-space-size=4096 node_modules/vite/bin/vite.js build --config vite-embedded.config.ts --outDir ./dist",
+    "dist_manifest_sha256": "0388f3b6617ef7bbcb281e32698f6a4d9818815d6be5aaf2c6f1a1c3b07eb965",
     "dist_manifest_format": "JSON object of relative path to SHA256, sorted keys, compact separators",
     "livekit_version": "2.23.0",
-    "livekit_patch_sha256": "f9bbabdd9212aa18e23251e837446d84022b45635d43b024d64b33c691894fc9",
-    "livekit_esm_sha256": "ca74d9b7b9825eb7516307d451f3594211a7305a9eb321881ee2461ef66f787a",
+    "livekit_patch_sha256": "034d9f722b54a7625a5def882fe1a850ec59a5b45acfbc4c86fe8b8c3fba4fad",
+    "livekit_esm_sha256": "eef96e138abd8ac4ff71c5d3718c533aaaacbb82c66c0111c8cda4224dc49138",
     "environment": {
-      "VITE_APP_VERSION": "0.28.2-letro.8+e1849d1d6",
+      "VITE_APP_VERSION": "0.28.2-letro.10+be3f36e1f",
       "VITE_PRODUCT_NAME": "Letro",
       "RAYON_NUM_THREADS": "2",
       "UV_THREADPOOL_SIZE": "2",
@@ -32,11 +32,9 @@
     "sha256": "d2fe789fd2879c8cb123bde862883ac980e6183698d1f86d9c2b4674a590cea5"
   },
   "validation": {
-    "behavior_pin": "12 capture binding tests and16 mute tests passed before and after ownership cleanup; two unsafe query alternatives detected",
-    "full_local_gates": "Types, oxlint, knip, component externals, formatting and localization passed;1298unit tests passed with7existing skips;45Storybook tests passed in installed Chrome",
-    "production_builds": "Embedded, standalone/widget and component builds passed; five committed source bodies verified in every target source map",
-    "consuming_iOS": "The consuming app records native verification separately against this immutable package revision",
-    "physical_interruption": "Actual iPhone WhatsApp, FaceTime and cellular recovery remains unverified"
+    "renderer": "Product and executable test/model behavior match independently reviewed 9c0e2102. Only two test/model comments were deleted. Retained local gates passed 1420 unit tests, 52 Storybook tests, lint, formatting, localization and declarations, with seven existing unit skips.",
+    "production_build": "This versioned embedded package was built locally with uploads disabled. The current renderer retains the Sentry attachment revert from merged PR21. Resource, source-map and dependency provenance are verified separately.",
+    "consuming_iOS": "The retained unsigned simulator app proves the identical renderer and native source with an earlier local version stamp. This new wrapper needs approved publication, an exact consuming app pin and signed physical interruption acceptance separately."
   },
   "matrix_js_sdk": {
     "repository": "https://git.postnumber.com/letro/matrix-js-sdk.git",
@@ -45,5 +43,5 @@
     "version": "44.0.0-letro.2",
     "source_tree": "5eec8ec9ecc1a814c3c02c0d9ae89b2be5808ef8"
   },
-  "previous_wrapper_revision": "ed22614679e47802769de0eb37230ef04e79fd5c"
+  "previous_wrapper_revision": "23dc9e62c68a138e7bab1366f2dd7040982b07ea"
 }
