@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "0.28.2-letro.12+0fbc802a2",
-  "source_revision": "0fbc802a2713ad017250542babddbd1e52da6d69",
+  "release": "0.28.2-letro.13+f14da10e2",
+  "source_revision": "f14da10e2a885e3be556dab55f4ea8386bc09e0b",
   "sentry_url_prefix": "app:///element-call/assets"
 }
