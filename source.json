@@ -1,6 +1,6 @@
 {
-  "revision": "82c8070214357d412ab81cd493769dd8938d5852",
-  "version": "0.28.2-letro.11+82c807021",
+  "revision": "0fbc802a2713ad017250542babddbd1e52da6d69",
+  "version": "0.28.2-letro.12+0fbc802a2",
   "contract": {
     "version": 1,
     "brands": [
@@ -14,13 +14,13 @@
   "build": {
     "kind": "local",
     "command": "pnpm build:embedded",
-    "dist_manifest_sha256": "eb560e989730e586622f182f221bf0e6aeecbd54a7dc706bb0d0f12b710bbf10",
+    "dist_manifest_sha256": "da227e609b1d926044ae511cef6b75c0dc5ff2ad83e4b133aae6e9d865a33431",
     "dist_manifest_format": "JSON object of relative path to SHA256, sorted keys, compact separators",
     "livekit_version": "2.23.0",
-    "livekit_patch_sha256": "f9bbabdd9212aa18e23251e837446d84022b45635d43b024d64b33c691894fc9",
-    "livekit_esm_sha256": "ca74d9b7b9825eb7516307d451f3594211a7305a9eb321881ee2461ef66f787a",
+    "livekit_patch_sha256": "c2809291a32515f17237468cfefb9ef84edcf2e666bebacace78f5fc4d0d30a7",
+    "livekit_esm_sha256": "941c058305c50fce09ad9b2b0315dc4c43b8fcf68fc3525babdf9cad72f327b7",
     "environment": {
-      "VITE_APP_VERSION": "0.28.2-letro.11+82c807021",
+      "VITE_APP_VERSION": "0.28.2-letro.12+0fbc802a2",
       "VITE_PRODUCT_NAME": "Letro",
       "RAYON_NUM_THREADS": "2",
       "UV_THREADPOOL_SIZE": "2",
@@ -32,8 +32,8 @@
     "sha256": "d2fe789fd2879c8cb123bde862883ac980e6183698d1f86d9c2b4674a590cea5"
   },
   "validation": {
-    "unit_tests": "54/54 Vitest passed across InCallView, tile, Interruption, and controls suites",
-    "physical_device_qa": "Verified on iPhone Air (iOS 27) and Poco X7 (Android): both-sides hold banner above EarpieceOverlay, PiP polish, Calling->Ringing, call outcomes, and free-magnetic PiP drag/swap"
+    "unit_tests": "1615 passed and 7 skipped in 151 Vitest suites",
+    "physical_device_qa": "Pending"
   },
   "matrix_js_sdk": {
     "repository": "https://git.postnumber.com/letro/matrix-js-sdk.git",
@@ -42,5 +42,5 @@
     "version": "44.0.0-letro.2",
     "source_tree": "5eec8ec9ecc1a814c3c02c0d9ae89b2be5808ef8"
   },
-  "previous_wrapper_revision": "23dc9e62c68a138e7bab1366f2dd7040982b07ea"
+  "previous_wrapper_revision": "02e03402a6e19a94d3f045f6586dba5e66c686dd"
 }
