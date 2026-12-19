@@ -1,6 +1,6 @@
 {
-  "revision": "f14da10e2a885e3be556dab55f4ea8386bc09e0b",
-  "version": "0.28.2-letro.13+f14da10e2",
+  "revision": "837bdb31bbfefbf30dc75843ea5a99e84a5808ae",
+  "version": "0.28.2-letro.14+837bdb31b",
   "contract": {
     "version": 1,
     "brands": [
@@ -14,13 +14,13 @@
   "build": {
     "kind": "local",
     "command": "pnpm build:embedded",
-    "dist_manifest_sha256": "6df82c75aa86f2964942cc952a1ac179c41d302557f90bb5d1fd84ad4e5b3909",
+    "dist_manifest_sha256": "a3f03b9c2c83fd09d99fcfb6820013bd1569099ba05a8e0b79e14936ada28dd5",
     "dist_manifest_format": "JSON object of relative path to SHA256, sorted keys, compact separators",
     "livekit_version": "2.23.0",
     "livekit_patch_sha256": "c2809291a32515f17237468cfefb9ef84edcf2e666bebacace78f5fc4d0d30a7",
     "livekit_esm_sha256": "941c058305c50fce09ad9b2b0315dc4c43b8fcf68fc3525babdf9cad72f327b7",
     "environment": {
-      "VITE_APP_VERSION": "0.28.2-letro.13+f14da10e2",
+      "VITE_APP_VERSION": "0.28.2-letro.14+837bdb31b",
       "VITE_PRODUCT_NAME": "Letro",
       "RAYON_NUM_THREADS": "2",
       "UV_THREADPOOL_SIZE": "2",
@@ -32,9 +32,9 @@
     "sha256": "d2fe789fd2879c8cb123bde862883ac980e6183698d1f86d9c2b4674a590cea5"
   },
   "validation": {
-    "unit_tests": "1621 passed and 7 skipped in 151 Vitest suites",
+    "unit_tests": "1,694 passed and 5 skipped across 157 test files",
     "telemetry_consent": "5/5",
-    "android_assets_sha256": "a34a1b86142e96f9d7ae33944282c07819be0d974b3c4d771efbed6da6da2a18",
+    "android_assets_sha256": "53c20ddd585fb8c1b343ff5f03e258f22eb1eab66b762ae283bb77c36ec1f4ff",
     "physical_device_qa": "Pending"
   },
   "matrix_js_sdk": {
@@ -44,5 +44,5 @@
     "version": "44.0.0-letro.2",
     "source_tree": "5eec8ec9ecc1a814c3c02c0d9ae89b2be5808ef8"
   },
-  "previous_wrapper_revision": "a265acc56c7456bef5db0d977e665b16120b4997"
+  "previous_wrapper_revision": "37e58119d77b10e3c0f855cad87252d5e9a378a4"
 }
