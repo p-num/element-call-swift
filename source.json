@@ -1,6 +1,6 @@
 {
-  "revision": "837bdb31bbfefbf30dc75843ea5a99e84a5808ae",
-  "version": "0.28.2-letro.14+837bdb31b",
+  "revision": "7644db6ee82eef886a248fe707032a7dafc28e26",
+  "version": "0.28.2-letro.15+7644db6ee",
   "contract": {
     "version": 1,
     "brands": [
@@ -14,13 +14,13 @@
   "build": {
     "kind": "local",
     "command": "pnpm build:embedded",
-    "dist_manifest_sha256": "a3f03b9c2c83fd09d99fcfb6820013bd1569099ba05a8e0b79e14936ada28dd5",
+    "dist_manifest_sha256": "7f33396cdee7634d570d0fda00cc3570c94ffec6b480e7181566d2983a8d02db",
     "dist_manifest_format": "JSON object of relative path to SHA256, sorted keys, compact separators",
     "livekit_version": "2.23.0",
     "livekit_patch_sha256": "c2809291a32515f17237468cfefb9ef84edcf2e666bebacace78f5fc4d0d30a7",
     "livekit_esm_sha256": "941c058305c50fce09ad9b2b0315dc4c43b8fcf68fc3525babdf9cad72f327b7",
     "environment": {
-      "VITE_APP_VERSION": "0.28.2-letro.14+837bdb31b",
+      "VITE_APP_VERSION": "0.28.2-letro.15+7644db6ee",
       "VITE_PRODUCT_NAME": "Letro",
       "RAYON_NUM_THREADS": "2",
       "UV_THREADPOOL_SIZE": "2",
@@ -32,17 +32,20 @@
     "sha256": "d2fe789fd2879c8cb123bde862883ac980e6183698d1f86d9c2b4674a590cea5"
   },
   "validation": {
-    "unit_tests": "1,694 passed and 5 skipped across 157 test files",
+    "unit_tests": "1,716 passed and 5 skipped across 157 test files",
     "telemetry_consent": "5/5",
-    "android_assets_sha256": "53c20ddd585fb8c1b343ff5f03e258f22eb1eab66b762ae283bb77c36ec1f4ff",
+    "android_assets_sha256": "90426606be3e6fae82c6a2fcae25084deef568df23720568478c8221f683529e",
     "physical_device_qa": "Pending"
   },
   "matrix_js_sdk": {
     "repository": "https://git.postnumber.com/letro/matrix-js-sdk.git",
-    "revision": "197ec5aa0d4caf61a6be286adea2f727d0dd3024",
-    "internal_revision": "996ed9cdfb40b5b5b496ccaf5b8e51a0d15bb030",
-    "version": "44.0.0-letro.2",
-    "source_tree": "5eec8ec9ecc1a814c3c02c0d9ae89b2be5808ef8"
+    "revision": "47432dbe65d1444b8b260d681d01add71ec5a09a",
+    "internal_revision": "cf2df9020ef9dbc7065a2704aacc07d359a053d4",
+    "version": "44.0.0-letro.3",
+    "source_tree": "4c347eb9bf7cb1072db95d63ea1e9a927b3578ee",
+    "archive_url": "https://git.postnumber.com/letro/matrix-js-sdk/releases/download/v44.0.0-letro.3/matrix-js-sdk-44.0.0-letro.3.tgz",
+    "sha256": "2fc47dfc3c3c6a4d242fb87f2242b97ac162b5d0b03f04d0786d7a743f813143",
+    "integrity": "sha512-H1cQte/B9k6pMWNnzA/b8k5MnwGvJPU3ZP6Y3wqZfyMPfj2moyXaO2yVriPpNQ0uGjGhggZatdHzAhxAzqFSwg=="
   },
-  "previous_wrapper_revision": "37e58119d77b10e3c0f855cad87252d5e9a378a4"
+  "previous_wrapper_revision": "45b6dd06bbc8700d27f463debe28f5b27cc2c00d"
 }

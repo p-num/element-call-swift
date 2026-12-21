@@ -11,4 +11,4 @@ public let appURL = Bundle.module.url(forResource: "index", withExtension: "html
 
 public let bundle = Bundle.module
 
-public let version = "0.28.2-letro.14+837bdb31b"
+public let version = "0.28.2-letro.15+7644db6ee"
